@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Social Preview Banner</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #2A2A32;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+  }
+
+  .banner {
+    width: 1280px;
+    height: 640px;
+    background: #2A2A32;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+  }
+
+  .top-strip {
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #D97706 0%, #F59E0B 40%, #EA580C 100%);
+  }
+
+  .banner::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(250,250,249,0.02) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(250,250,249,0.02) 1px, transparent 1px);
+    background-size: 30px 30px;
+    pointer-events: none;
+  }
+
+  .left {
+    position: relative; z-index: 1;
+    width: 50%;
+    padding: 72px 40px 56px 72px;
+    display: flex; flex-direction: column; justify-content: center;
+  }
+
+  .number {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+    font-size: 140px; font-weight: 700;
+    color: #FAFAF9; line-height: 0.85;
+    letter-spacing: -0.02em; margin-bottom: 10px;
+  }
+
+  .title {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+    font-size: 26px; font-weight: 700;
+    color: #D97706;
+    letter-spacing: 4px; text-transform: uppercase;
+    margin-bottom: 22px;
+  }
+
+  .subtitle {
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 17px; color: #A1A1AA;
+    font-weight: 400; margin-bottom: 30px; line-height: 1.5;
+  }
+
+  .badges {
+    display: flex; gap: 12px;
+    margin-bottom: 32px; flex-wrap: wrap;
+  }
+
+  .badge {
+    font-family: 'Inter', system-ui, sans-serif;
+    padding: 8px 20px; border-radius: 8px;
+    font-size: 13px; font-weight: 600;
+    background: transparent; border: 2px solid;
+  }
+
+  .badge-1 { border-color: #D97706; color: #D97706; }
+  .badge-2 { border-color: #F59E0B; color: #F59E0B; }
+  .badge-3 { border-color: #EA580C; color: #EA580C; }
+
+  .versions {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px; font-weight: 500;
+    color: #A1A1AA; letter-spacing: 0.05em;
+    display: flex; gap: 10px; align-items: center;
+  }
+  .versions .sep { color: #36363E; }
+
+  .right {
+    position: relative; z-index: 1;
+    width: 50%;
+    padding: 56px 56px 56px 16px;
+    display: flex; align-items: center;
+  }
+
+  .code-window {
+    width: 100%;
+    background: rgba(54, 54, 62, 0.8);
+    border: 1px solid rgba(250,250,249,0.06);
+    border-radius: 12px; overflow: hidden;
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.3);
+    max-height: 100%;
+  }
+  .code-window * { overflow: hidden; }
+
+  .code-titlebar {
+    background: rgba(42, 42, 50, 0.95);
+    padding: 12px 16px;
+    display: flex; align-items: center; gap: 8px;
+    border-bottom: 1px solid rgba(250,250,249,0.04);
+  }
+
+  .dot { width: 12px; height: 12px; border-radius: 50%; }
+  .dot-red    { background: #DC2626; }
+  .dot-yellow { background: #F59E0B; }
+  .dot-green  { background: #16A34A; }
+
+  .code-filename {
+    color: #A1A1AA; font-size: 13px;
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 500; margin-left: auto; margin-right: auto;
+  }
+
+  .code-body {
+    padding: 20px 24px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px; line-height: 1.7; color: #FAFAF9;
+  }
+
+  .comment  { color: #A1A1AA; }
+  .keyword  { color: #EA580C; }
+  .function { color: #D97706; }
+  .string   { color: #34D399; }
+  .operator { color: #2563EB; }
+  .cursor {
+    display: inline-block; width: 8px; height: 17px;
+    background: #D97706; vertical-align: text-bottom;
+  }
+
+  .foundation {
+    position: absolute; bottom: 28px; right: 44px;
+    text-align: right; z-index: 1;
+  }
+  .foundation-name {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+    font-size: 18px; font-weight: 700; letter-spacing: 0.5px;
+  }
+  .foundation-name .open { color: #FAFAF9; }
+  .foundation-name .aec  { color: #D97706; }
+  .foundation-sub {
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 11px; color: #A1A1AA;
+    font-weight: 500; letter-spacing: 1px;
+  }
+</style>
+</head>
+<body>
+  <div class="banner">
+    <div class="top-strip"></div>
+    <div class="left">
+      <div class="number">6</div>
+      <div class="title">Deterministic Skills</div>
+      <div class="subtitle">for safe development on open-pdf-studio<br>bridging PDF.js, pdf-lib, SolidJS &amp; Tauri</div>
+      <div class="badges">
+        <div class="badge badge-1">PDF.js / pdf-lib</div>
+        <div class="badge badge-2">SolidJS / Tauri 2</div>
+        <div class="badge badge-3">i18next</div>
+      </div>
+      <div class="versions">
+        Tauri 2.10 <span class="sep">|</span> SolidJS 1.9 <span class="sep">|</span> pdf-lib 1.17 <span class="sep">|</span> PDF.js 5.4
+      </div>
+    </div>
+    <div class="right">
+      <div class="code-window">
+        <div class="code-titlebar">
+          <div class="dot dot-red"></div>
+          <div class="dot dot-yellow"></div>
+          <div class="dot dot-green"></div>
+          <span class="code-filename">pdf_bridge.js</span>
+        </div>
+        <div class="code-body">
+          <span class="comment">// ALWAYS clone before PDF.js transfer</span><br>
+          <span class="keyword">const</span> bytes = <span class="keyword">await</span> <span class="function">readFile</span>(path);<br>
+          originalBytesCache.<span class="function">set</span>(<br>
+          &nbsp;&nbsp;path, bytes.<span class="function">slice</span>()<br>
+          );<br>
+          <br>
+          <span class="comment">// PDF.js for rendering</span><br>
+          <span class="keyword">const</span> pdfDoc = <span class="keyword">await</span><br>
+          &nbsp;&nbsp;pdfjsLib.<span class="function">getDocument</span>({<br>
+          &nbsp;&nbsp;&nbsp;&nbsp;data: bytes<br>
+          &nbsp;&nbsp;}).promise;<br>
+          <br>
+          <span class="comment">// pdf-lib for saving (from cache!)</span><br>
+          <span class="keyword">const</span> cached =<br>
+          &nbsp;&nbsp;originalBytesCache.<span class="function">get</span>(path);<br>
+          <span class="keyword">const</span> libDoc = <span class="keyword">await</span><br>
+          &nbsp;&nbsp;PDFDocument.<span class="function">load</span>(cached);<span class="cursor"></span>
+        </div>
+      </div>
+    </div>
+    <div class="foundation">
+      <div class="foundation-name"><span class="open">Open</span><span class="aec">AEC</span></div>
+      <div class="foundation-sub">Foundation</div>
+    </div>
+  </div>
+</body>
+</html>

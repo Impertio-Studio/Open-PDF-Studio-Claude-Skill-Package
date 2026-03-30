@@ -1,0 +1,31 @@
+{
+  "name": "@openaec/open-pdf-studio-claude-skill-package",
+  "version": "1.1.0",
+  "description": "6 deterministic Claude skills for open-pdf-studio technology boundaries — PDF.js, pdf-lib, SolidJS, Tauri 2, i18next",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OpenAEC-Foundation/Open-PDF-Studio-Claude-Skill-Package"
+  },
+  "keywords": [
+    "agent-skills",
+    "agentskills",
+    "claude-skills",
+    "pdf",
+    "solidjs",
+    "tauri",
+    "pdfjs",
+    "pdf-lib",
+    "deterministic"
+  ],
+  "agents": {
+    "skills": [
+      { "name": "pdfstudio-core-pdfjs-pdflib-bridge", "path": "./skills/source/pdfstudio-core/pdfstudio-core-pdfjs-pdflib-bridge" },
+      { "name": "pdfstudio-core-solidjs-vanilla-bridge", "path": "./skills/source/pdfstudio-core/pdfstudio-core-solidjs-vanilla-bridge" },
+      { "name": "pdfstudio-core-tauri-pdf-filesystem", "path": "./skills/source/pdfstudio-core/pdfstudio-core-tauri-pdf-filesystem" },
+      { "name": "pdfstudio-errors-pdf-corruption", "path": "./skills/source/pdfstudio-errors/pdfstudio-errors-pdf-corruption" },
+      { "name": "pdfstudio-impl-annotation-pipeline", "path": "./skills/source/pdfstudio-impl/pdfstudio-impl-annotation-pipeline" },
+      { "name": "pdfstudio-impl-i18next-solid", "path": "./skills/source/pdfstudio-impl/pdfstudio-impl-i18next-solid" }
+    ]
+  }
+}

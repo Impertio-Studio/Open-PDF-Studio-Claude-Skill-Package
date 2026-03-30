@@ -15,7 +15,7 @@ metadata:
   version: "1.0"
 ---
 
-# Tauri PDF Filesystem — IPC, File Locking & Binary Transfer
+# Tauri PDF Filesystem: IPC, File Locking & Binary Transfer
 
 ## Purpose
 

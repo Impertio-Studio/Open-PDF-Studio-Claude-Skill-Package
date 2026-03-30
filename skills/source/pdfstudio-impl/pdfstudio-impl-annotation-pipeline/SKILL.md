@@ -15,7 +15,7 @@ metadata:
   version: "1.0"
 ---
 
-# Annotation Pipeline — End-to-End Flow
+# Annotation Pipeline: End-to-End Flow
 
 ## Purpose
 
@@ -186,7 +186,7 @@ ALWAYS check `isClosed()` after async operations. If the document was closed whi
 
 ## Stage 2: Rendering Annotations
 
-### rendering.js — Canvas2D Drawing
+### rendering.js: Canvas2D Drawing
 
 `js/annotations/rendering.js` draws all annotations on the overlay canvas using pure Canvas2D API. It does NOT use PDF.js or pdf-lib for rendering.
 

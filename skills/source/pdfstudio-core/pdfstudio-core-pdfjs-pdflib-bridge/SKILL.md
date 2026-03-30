@@ -34,7 +34,7 @@ metadata:
 
 ## Technology Boundary
 
-### Side A: PDF.js (pdfjs-dist v5.4) — Rendering & Parsing
+### Side A: PDF.js (pdfjs-dist v5.4): Rendering & Parsing
 
 PDF.js is the **read-only** side. It handles:
 
@@ -48,7 +48,7 @@ PDF.js renders annotations internally, but the app **disables** this (`annotatio
 
 **Limitation**: PDF.js does NOT expose all annotation properties. Interior colors (`IC`), appearance stream colors, and certain opacity values are inaccessible through PDF.js alone.
 
-### Side B: pdf-lib (v1.17) — Creation & Saving
+### Side B: pdf-lib (v1.17): Creation & Saving
 
 pdf-lib is the **write** side. It handles:
 

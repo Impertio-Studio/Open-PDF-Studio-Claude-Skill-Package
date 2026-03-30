@@ -6,7 +6,8 @@ description: >
   buffer detachment, coordinate misalignment, lost annotations, form field
   corruption, and file locking errors.
   Keywords: PDF corruption, save failure, buffer detachment, annotation lost,
-  coordinate error, form field, file lock, originalBytesCache, CropBox.
+  coordinate error, form field, file lock, originalBytesCache, CropBox,
+  saved PDF broken, annotations disappeared, PDF unreadable after save.
 license: MIT
 compatibility: "Designed for Claude Code. Specific to open-pdf-studio."
 metadata:

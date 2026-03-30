@@ -8,7 +8,8 @@ description: >
   Covers the hybrid architecture, bridge.ts re-export pattern, createMutable
   shared state, per-document state delegation, and data flow direction rules.
   Keywords: bridge.ts, SolidJS, vanilla JS, createMutable, state, stores,
-  hybrid architecture, reactivity, facade pattern, multi-document.
+  hybrid architecture, reactivity, facade pattern, multi-document, UI not
+  updating, state out of sync, SolidJS meets vanilla.
 license: MIT
 compatibility: "Designed for Claude Code. Specific to open-pdf-studio (SolidJS 1.9, Tauri 2.10)."
 metadata:

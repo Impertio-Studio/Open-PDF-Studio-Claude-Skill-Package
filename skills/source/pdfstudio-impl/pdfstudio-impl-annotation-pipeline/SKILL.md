@@ -7,7 +7,8 @@ description: >
   Covers the end-to-end flow: PDF file → PDF.js parsing → app model → canvas
   rendering → user editing → pdf-lib serialization → saved PDF file.
   Keywords: annotations, pipeline, coordinate transform, CropBox, canvas overlay,
-  dual canvas, rendering, saver, loader, annotation-converter, stamp, freetext.
+  dual canvas, rendering, saver, loader, annotation-converter, stamp, freetext,
+  annotations wrong position, add annotation, annotation workflow.
 license: MIT
 compatibility: "Designed for Claude Code. Specific to open-pdf-studio."
 metadata:

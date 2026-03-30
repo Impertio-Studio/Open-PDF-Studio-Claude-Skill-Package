@@ -8,7 +8,8 @@ description: >
   Covers dual-parse architecture, buffer management, color extraction bridge,
   and the three coordinate systems that interact during annotation save/load.
   Keywords: PDF.js, pdf-lib, originalBytesCache, annotation coordinates, CropBox,
-  viewport, saver, loader, buffer detachment, dual parse.
+  viewport, saver, loader, buffer detachment, dual parse, bridge between
+  viewer and editor, coordinate mismatch, PDF save corrupted.
 license: MIT
 compatibility: "Designed for Claude Code. Specific to open-pdf-studio (PDF.js 5.4, pdf-lib 1.17)."
 metadata:

@@ -7,7 +7,8 @@ description: >
   Covers dual IPC patterns, Uint8Array transfer, file locking via Rust File handles,
   and the complete file open/edit/save pipeline through Tauri.
   Keywords: Tauri, filesystem, invoke, readBinaryFile, writeBinaryFile, file lock,
-  Uint8Array, IPC, Rust commands, save pipeline.
+  Uint8Array, IPC, Rust commands, save pipeline, file open fails, save not
+  working, file locked, Tauri file operations.
 license: MIT
 compatibility: "Designed for Claude Code. Specific to open-pdf-studio (Tauri 2.10)."
 metadata:

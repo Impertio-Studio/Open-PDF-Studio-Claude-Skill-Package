@@ -7,7 +7,8 @@ description: >
   Covers i18next configuration, 8 namespaces, RTL support, Farsi/Arabic
   digit conversion, and the SolidJS signal bridge for reactive translations.
   Keywords: i18next, SolidJS, useTranslation, translations, RTL, namespaces,
-  language detection, Farsi digits, localization, i18n.
+  language detection, Farsi digits, localization, i18n, add new language,
+  translation not showing, language switch, multi-language.
 license: MIT
 compatibility: "Designed for Claude Code. Specific to open-pdf-studio (i18next 25.x, SolidJS 1.9)."
 metadata:
